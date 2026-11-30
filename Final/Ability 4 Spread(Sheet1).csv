@@ -1,0 +1,152 @@
+﻿Hero Name,Ability Name,Description,Tier 1,Tier 2,Tier 3
+Abrams,Seismic Impact,"Leap high into the air before crashing into the ground, dealing  spirit damage and applying  stun.",-30s Cooldown,+0.8s Stun Duration,"On cast, become Unstoppable for 5s and +6m Impact Radius"
+Apollo,Itali Lo Sahn,"Charge up and perform a long range slash. Struck enemies cannot take action or heal and are stuck in slow motion. When this effect expires, they suffer devastating damage, dealing bonus damage against half-health enemies.",+8m Dash Range,-35s Cooldown,+60% Bonus Damage
+Baba,Feed the Birds,"Cover targets in front of you with bread, adding a stacking  slow . When the channel ends a flock of pigeons bombard the targets, dealing  spirit damage and hexing each target into a pigeon, increasing in both damage and duration based on bread count.","+4m Cast Range
++32% Max Slow",-55s Cooldown,"+125 Max Damage
++1.5 Spirit Scaling
++0.5s Max Duration"
+Bebop,Hyper Beam,Channel a powerful torrent of energy that deals  spirit damage and applies  slow.,-20s Cooldown,+108 Damage Per Second,Hyper Beam heals Bebop for 65% of its damage on Heroes. 20% on non-hero
+Billy,Chain Gang,"Chain nearby enemies to you. Chained enemies cannot use movement abilities and receive a heavy  slow when they pull on the chain.
+
+After a delay, yank everyone towards Billy and deal  spirit damage.",+40%  spirit resist &  bullet resist,-40s Cooldown,"+5m Range
++1.3s of Unstoppable Per Hero pulled in"
+Calico,Return to Shadows,"Instantly turn to shadows, becoming untargetable, gaining  bonus move speed, and dealing  spirit damage.
+
+After a delay, return from the shadows, dealing  spirit damage again.",-20s Cooldown,+75 Damage and +20% Move Speed,On Completion: Heal for 450 and refund all ability cooldowns
+Celeste,Shining Wonder,"Launch a deadly orb of light that deals  spirit damage and applies  slow and reduces Dash Distance on impact. The orb then bounces to the enemies within range. If no target is found, the orb will linger for a short duration while continuing to look for targets.",-14% Move Speed and -14% Dash Distance,+90 Damage and Increased Spirit Scaling,+6 Max Bounces and -30s Cooldown
+Deadman Danny,Close the Deal,"Grab an enemy and give them a hands-on demonstration, flying high into the air before crashing back to the ground.
+
+You and the participant take  spirit damage over time while falling and  spirit damage upon impact. Damage is increased to enemies under 50% health.",+90 Damage,-35s Cooldown,"+0.5s Stun
++8 Damage / Meter"
+The Doorman,Hotel Guest,"Send the target's physical body to be a guest at the Baroness Hotel. The guest is to promptly make their way to the exit elevator, where they'll be sent back to their original position.
+
+A stay at the Baroness Hotel is paid for in  spirit damage. Failure to check-out on time costs additional  spirit damage.",1 Stamina Drain and -20 Cooldown,"+150 Damage
++1.5s Stun on Failure to Check Out","Unstoppable while the Baroness is occupied.
+15s Cooldown on Failure to Check Out."
+Drifter,Eternal Night,"Surround nearby enemy heroes in darkness, severely limiting their vision of other units. Affected enemies are briefly revealed to you and are considered isolated for the duration.
+
+You gain  bonus sprint speed.",+10m Sprint Speed,-40s Cooldown,+2.75s Duration and +1 Max Target.
+Dynamo,Singularity,"Create a singularity in your hands, dealing  spirit damage over time, applying  stun, and pulling in nearby enemies.",+2m Singularity Radius,+0.75s Channel Duration,+6% Max Health as Damage
+Graves,Borrowed Decree,"Innate: Abilities can summon Ghouls that shamble toward the enemy base, dealing  melee damage. They explode when they approach a hero or objective, dealing  spirit damage in an area and applying a brief  slow
+Active: Create a gravestone at a target location that summons Ghouls over time. Enemies can destroy the gravestone with two heavy melees.","+25% Ghoul Speed
+-15s Cooldown",+10s Duration,"On Death: Deal +5% Current Health as Damage
+-0.3s Time To Spawn"
+Grey Talon,Guided Owl,"After 1.5s cast time, launch a spirit owl that you control and which explodes on impact, damaging and stunning enemies. Hold Move forward to accelerate the owl.
+Press Jump / mantle to release control. Gain permanent Spirit Power for each enemy hero killed with Guided Owl.",+85 Damage,-40s Cooldown,"After hit, kills enemies that are below 22% Health"
+Haze,Bullet Dance,"Enter a flurry, firing your weapon at nearby enemies with perfect accuracy and added Bullet Damage.",+7 Weapon Damage,"+10% Fire Rate
++3m Movespeed","+40% Evasion
+-65s Cooldown"
+Holliday,Spirit Lasso,"Throw out your lasso, dealing  spirit damage,  pulling, and applying  stun.
+Using a Bounce Pad extends the duration of Spirit Lasso.",+80 Damage,+0.75s Duration,-40s Cooldown
+Infernus,Concussive Combustion,"Become a living bomb, dealing  spirit damage and applying  stun to all nearby enemies after a delay.
+
+Once cast, Concussive Combustion cannot be interrupted.",+100 Damage,-65s Cooldown and +100% Explosion Lifesteal,"+0.9s Stun Duration and +10m Radius
+Increased Spirit Scaling"
+Ivy,Air Drop,"Grab an ally and take flight with them. Drop your ally to cause an explosion, dealing  spirit damage. You and your ally gain increased Outgoing Damage when flying ends.
+
+Cooldown reduced by 30% when used on allies.
+Taking damage briefly disables using the ability.
+While lifted, your ally cannot attack and deals -20% damage.",On Fly End : 300 Barrier to Ivy and ally that scales with Spirit,+32% Slow for 3s on enemies hit,"Silence for 3s on enemies hit.
+Increases damage and barrier scaling."
+Kelvin,Frozen Shelter,"Target yourself or a Hero to freeze the air and create an impenetrable dome around them. While in the dome, allies gain rapid  regeneration and enemies are slowed.
+
+Objectives become Invulnerable and Frozen under Frozen Shelter",-30s Cooldown,"+1.5s Duration
+Applies -20% Fire Rate","Purges non-ult debuffs for you and your allies.
++75 Health Regen and increased Spirit Scaling"
+Lady Geist,Soul Exchange,Swaps health levels with an enemy target. There is a minimum health percentage that enemies can be brought down to and a minimum amount of health received based on victims current health.,-50s Cooldown,Silence enemies within 25m for 3s,"On cast, +60 Spirit Power, +40% Fire Rate and +50% Spirit Resistance for 8s."
+Lash,Death Slam,"Focus on enemies to connect whips to them. After channeling, connected enemies are lifted and stunned then slammed into the ground. Your victims and any enemies in the landing zone will be damaged and slowed.
+Press Fire to throw connected enemies early. Enemies that are not in line of sight or go out of range during the latch time will not be grabbed.",+12m Max Throw Distance,-35s Cooldown,"Stun enemies in Radius for 1.2s
++6m Cast Range"
+McGinnis,Heavy Barrage,"Unleashes a volley of rockets that home in on a targeted location.
+
+McGinnis is slowed and is still able to use stamina.",Applies 24% movement and dash slow for 1s,-45s Cooldown and +6s Duration,+2m Radius and +15 Damage per Rocket with increased spirit scaling
+Mina,Nox Nostra,"Active: Unleash a cloud of bats that seek out targets, each dealing  spirit damage and applying  Silence.
+
+Passive: Triggering Love Bites against heroes permanently increases the number of bats released.",+1.9 Damage,-45s Cooldown,On Hit: Deal +0.5% Current Health as Damage
+Mirage,Traveler,"Target a location on the minimap. After a brief wait, teleport to that location. Taking damage or being Stunned, Immobilized, put to Sleep or Movement Silenced during the wait period causes the teleport to be interrupted.
+
+After teleporting, gain a Barrier.",+3m Move Speed and +20% Fire Rate,-65s Cooldown,"Cannot be interrupted by damage
+Barrier gains Spirit Scaling"
+Mo & Krill,Combo,"Hold the target in place, stunning them and dealing damage during the channel. If they die during, or within 3 seconds of Combo ending, you permanently gain max health.",+100% lifesteal,-30s Cooldown and +50% Bullet Resist,+0.7s Duration and +35 Damage Per Second and increased scaling
+Nurse Harrow,Lurking Terrors,"Open your bag and reveal the horrors you carry inside, dealing  spirit damage over time to enemies in front of you. Enemies looking at you build up terror and cannot use stamina or movement abilities. At max terror, they flee in fear away from you.
+
+Each leech you have collected adds fear duration.
+
+Enemies facing away from you take 50% damage unless feared.",-50s Cooldown,"-20% Move Speed and Fire Rate
++30 DPS","+3s Channel Time
++0.5 Spirit Scaling
+Takes 50% Reduced Damage while channeling"
+Paige,Rallying Charge,"Release a wave of spectral knights and steeds that charge across the entire city,  healing allies and dealing  spirit damage to enemies.
+
+The strength of the  heal and  spirit damage is amplified as the knights travel further.",+150 Heal Amount,"Increase width by +4 Steeds
+-45 Cooldown","+160 Damage
++0.5s Stun Duration
++70% Max Amp"
+Paradox,Paradoxical Swap,Fire a projectile that swaps your position with the target enemy hero.,200 Barrier for 8s. Barrier scales with Spirit,-30s Cooldown and +13m Cast Range,Swaps all enemies within 7m of hit target and +10% Max Health Damage
+Pocket,Affliction,Applies  damage over time to enemies nearby.,-35s Cooldown,+3s Duration and +4m Radius,"Prevents all healing
++13 DPS with increased Spirit scaling"
+Rat King,"Rule, Ratannia!","Charge up and summon the banner of Ratannia, granting all nearby allies increased  move speed, immunity from slows, and reduced incoming damage while near the banner.
+Slam the banner into the ground causing the sewers below to violently erupt, dealing  bullet damage while applying  knockup and  slow to all enemies in the area. Rats will swarm out of the sewers, applying Rat Swarm to enemies they hit.","+2m Move Speed
+-25s Cooldown","+5s Flag Duration
++8m Radius",+150 Damage and +10% Damage Reduction
+Rem,Naptime,"Cast your gaze forward, piercing walls and floors. Enemies in the gaze are slowed, have reduced dash distance, and cannot use movement abilities.
+
+When the channel ends they fall asleep before waking up to a splitting headache that deals heavy  spirit damage.",-1 Stamina On Wake and no Stamina Regen while sleeping,+3m Radius and +0.75s Sleep Duration,"-55s cooldown
+Reduced damage and unstoppable while channeling"
+Seven,Storm Cloud,"Channel an expanding storm cloud around you that damages all enemies within its radius. Enemies do not take damage when they are out of line-of-sight.
+While channeling, press Fire to mark the targeted area to be struck with a powerful lightning bolt that knocks enemies away after a 0.25s delay. One use per cast.",+55% Bullet Resist while channeling Storm Cloud,"+7s Channel Time
++10m Final Radius
++5m Initial Radius","+65 DPS
++4m Flight Speed"
+Shiv,Killing Blow,"Active: Leap forward, dealing  spirit damage to the first enemy hero. If they are below the kill threshold, execute them instead.
+Finishing an enemy with Killing Blow lets you recast for 12s
+
+Passive: Damaging enemies fills you with rage. While at full rage, Shiv gains increased damage and unlocks special properties on his other abilities.","+6 m Range
++2 m/s in Full Rage.","+16% Full Rage Bonus Damage
+-25s Cooldown",+10% Enemy Health Threshold
+Silver,Lycan's Curse,"Passive: Dealing damage generates bloodlust, increased at low health. At max bloodlust, you automatically cast Lycan Curse.
+
+Active: Instantly transform, gaining increased  max health, and stacking  fire rate on enemy heroes, and replacing your abilities and weapon with their ferocious versions.",+15% Bullet & Spirit Resistance,+4 m/s Move Speed and 200 Bonus Health,On Hero Kill: Refresh abilities and duration
+Sinclair,Audience Participation,"Copy the Ultimate of an enemy hero for a limited time. Reactivating the ability will use the Copied Ultimate instead.
+
+Copies will inherit this ability's upgrade points.
+Audience Participation will also copy the cooldown.",Upgrade the Copy.,Upgrade the Copy AGAIN!,Upgrade the Copy ONCE AGAIN!
+Solomon,Develop Queen,"Summon a queen that crashes down, dealing  spirit damage in an area. After a delay, the queen releases squares in straight lines that deal  spirit damage again and apply  stun.
+
+Heroes hit that are low health are checkmated, executing them.
+
+Move ( Zoom / alt-fire): The queen leaps to the target location, dealing the same effects again.
+
+Re-activate to recall the queen early, ending the ability.",-40s Cooldown,"+15% Slow
++150 Checkmate Threshold","+2 Moves
++1 Square Range"
+Venator,Ira Domini,"Load your crossbow with 3 stakes, dealing massively increased  weapon damage.
+
+The final stake is blessed, dealing bonus  pure damage and executing low-health enemies.",While Active: Gain 1.2 m/s Move Speed,-15s Ability Cooldown and +65 Bonus Damage,All Stakes are Blessed
+Victor,Shocking Reanimation,"Release a wave after taking lethal damage, applying a diminishing  slow.
+
+After a brief channel you reanimate, dealing  spirit damage and applying  stun to nearby enemies.",While On Cooldown: Gain +15% Fire Rate and 6 Spirit Damage per Bullet,+50% Rebirth Health,"+175 Damage
++1.5 Stun
+-95s Cooldown"
+Vindicta,Assassinate,Use your scoped rifle to fire a powerful shot over long distances. Deal only partial damage until fully charged after 1s of being scoped. Does bonus damage to enemies with less than 50% health remaining. Landing a killing blow on a player with Assassinate grants you bonus weapon damage.,-15s Cooldown,+80 Max Bonus Damage,+4% Weapon Damage Per Kill
+Violet,Abstract Landscape,"Create a circular display of ink that blocks vision and grants allies  Spirit.
+
+Enemies inside are revealed, and leaving causes them to take  spirit damage and suffer from  Silence and  slow, destroying the ink in the process.",-20s Cooldown,"On Buff: +25% Spirit Lifesteal
++15 Spirit Power","+1.25s Silence Duration
++4s Ability Duration"
+Viscous,Goo Ball,"Morph into a large goo ball that deals damage and stuns enemies on impact. The ball grants large amounts of Bullet and Spirit resist, bounces off walls and can double jump.",-25s Cooldown,+70 Damage and +20% Resists,"+7s Duration, +0.3s Stun Duration, and +0.2 Spirit Scaling"
+Vyper,Petrifying Bola,"Throw an explosive bola. On exploding, the bola  Slows and  Damages all enemies in the area.
+
+Direct hits deal  Additional Damage and Petrify instead. Petrified units block all damage, but cannot take actions.",+49.5 Petrify Damage,-20s Cooldown,+1s Petrify Duration. Petrifies all enemies in the area.
+Warden,Last Stand,"After charging for 2s, release pulses that damage enemies and heal you based on the damage done.
+While channeling Last Stand you have greatly increased bullet and spirit resist.
+
+Immune to fear while Last Stand is active.",+4m Radius,"+50 DPS
+-40s Cooldown","+4s Duration
+Unstoppable and +30% Resists while channeling"
+Wraith,Telekinesis,"Lift an enemy hero into the air and then slam them towards the target location.
+Slamming the target into the ground deals  spirit damage, applying  slow and prevents Stamina and movement-based items and abilities",+100 Damage,-45s Cooldown,+1.5s Debuff Duration and +6m Throw and Cast Range
+Yamato,Shadow Transformation,"Become infused with Yamato's shadow soul. After an initial invincible transformation your abilities are refreshed and are 60% faster. You gain immunity to negative status effects and have greatly increased bullet and spirit resist.
+When you get a hero kill, you heal and the duration is extended.",+7 Weapon Damage,+4m Move Speed and -30 Cooldown,"+3s Duration
++30% Bullet Resist
++30% Spirit Resist"
