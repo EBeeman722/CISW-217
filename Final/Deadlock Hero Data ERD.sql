@@ -3,134 +3,110 @@
 BEGIN;
 
 
-CREATE TABLE IF NOT EXISTS public."Deadlock Heroes"
-(
-    "Hero Name" text NOT NULL,
-    "Ability 1" text,
-    "Ability 2" text,
-    "Ability 3" text,
-    "Ability 4" text,
-    PRIMARY KEY ("Hero Name")
-);
-
 CREATE TABLE IF NOT EXISTS public."Ability 1 Spread"
 (
-    "Hero Name" text NOT NULL,
-    "Ability Name" text NOT NULL,
-    "Description" text,
-    "Tier 1" text,
-    "Tier 2" text,
-    "Tier 3" text,
-    PRIMARY KEY ("Ability Name")
+    "Hero Name" text COLLATE pg_catalog."default" NOT NULL,
+    "Ability Name" text COLLATE pg_catalog."default" NOT NULL,
+    "Description" text COLLATE pg_catalog."default",
+    "Tier 1" text COLLATE pg_catalog."default",
+    "Tier 2" text COLLATE pg_catalog."default",
+    "Tier 3" text COLLATE pg_catalog."default",
+    CONSTRAINT "Ability 1 Spread_pkey" PRIMARY KEY ("Ability Name")
 );
 
 CREATE TABLE IF NOT EXISTS public."Ability 2 Spread"
 (
-    "Hero Name" text NOT NULL,
-    "Ability Name" text NOT NULL,
-    "Description" text,
-    "Tier 1" text,
-    "Tier 2" text,
-    "Tier 3" text,
-    PRIMARY KEY ("Ability Name")
+    "Hero Name" text COLLATE pg_catalog."default" NOT NULL,
+    "Ability Name" text COLLATE pg_catalog."default" NOT NULL,
+    "Description" text COLLATE pg_catalog."default",
+    "Tier 1" text COLLATE pg_catalog."default",
+    "Tier 2" text COLLATE pg_catalog."default",
+    "Tier 3" text COLLATE pg_catalog."default",
+    CONSTRAINT "Ability 2 Spread_pkey" PRIMARY KEY ("Ability Name")
 );
 
 CREATE TABLE IF NOT EXISTS public."Ability 3 Spread"
 (
-    "Hero Name" text NOT NULL,
-    "Ability Name" text NOT NULL,
-    "Description" text,
-    "Tier 1" text,
-    "Tier 2" text,
-    "Tier 3" text,
-    PRIMARY KEY ("Ability Name")
+    "Hero Name" text COLLATE pg_catalog."default" NOT NULL,
+    "Ability Name" text COLLATE pg_catalog."default" NOT NULL,
+    "Description" text COLLATE pg_catalog."default",
+    "Tier 1" text COLLATE pg_catalog."default",
+    "Tier 2" text COLLATE pg_catalog."default",
+    "Tier 3" text COLLATE pg_catalog."default",
+    CONSTRAINT "Ability 3 Spread_pkey" PRIMARY KEY ("Ability Name")
 );
 
 CREATE TABLE IF NOT EXISTS public."Ability 4 Spread"
 (
-    "Hero Name" text NOT NULL,
-    "Ability Name" text NOT NULL,
-    "Description" text,
-    "Tier 1" text,
-    "Tier 2" text,
-    "Tier 3" text,
-    PRIMARY KEY ("Ability Name")
+    "Hero Name" text COLLATE pg_catalog."default" NOT NULL,
+    "Ability Name" text COLLATE pg_catalog."default" NOT NULL,
+    "Description" text COLLATE pg_catalog."default",
+    "Tier 1" text COLLATE pg_catalog."default",
+    "Tier 2" text COLLATE pg_catalog."default",
+    "Tier 3" text COLLATE pg_catalog."default",
+    CONSTRAINT "Ability 4 Spread_pkey" PRIMARY KEY ("Ability Name")
+);
+
+CREATE TABLE IF NOT EXISTS public."Deadlock Heroes"
+(
+    "Hero Name" text COLLATE pg_catalog."default" NOT NULL,
+    "Ability 1" text COLLATE pg_catalog."default",
+    "Ability 2" text COLLATE pg_catalog."default",
+    "Ability 3" text COLLATE pg_catalog."default",
+    "Ability 4" text COLLATE pg_catalog."default",
+    CONSTRAINT "Deadlock Heroes_pkey" PRIMARY KEY ("Hero Name")
 );
 
 CREATE TABLE IF NOT EXISTS public."Hero Health Data"
 (
-    "Hero Name" text NOT NULL,
+    "Hero Name" text COLLATE pg_catalog."default" NOT NULL,
     "Hero ID" bigserial NOT NULL,
     "Base Health" integer,
-    "Base Regen" numeric(2, 2),
+    "Base Regen" numeric(5, 2),
     "Base Spirit Res" integer,
     "Base Weapon Res" integer,
-    PRIMARY KEY ("Hero ID")
+    CONSTRAINT "Hero Health Data_pkey" PRIMARY KEY ("Hero ID")
 );
 
 CREATE TABLE IF NOT EXISTS public."Hero Meta Data"
 (
-    "Hero Name" text NOT NULL,
+    "Hero Name" text COLLATE pg_catalog."default" NOT NULL,
     "Hero ID" bigserial NOT NULL,
-    "Win Rate" numeric(3, 2) NOT NULL,
-    "Pick Rate" numeric(3, 2) NOT NULL,
-    PRIMARY KEY ("Hero ID")
-);
-
-CREATE TABLE IF NOT EXISTS public."Hero Weapon Stats"
-(
-    "Hero Name" text NOT NULL,
-    "Weapon Name" text NOT NULL,
-    "Base Damage" numeric(5, 2),
-    "Base Fire Rate" numeric(5, 2),
-    "Base DPS" numeric(5, 2),
-    "Shots Fired" integer,
-    PRIMARY KEY ("Weapon Name")
+    "Win Rate" numeric(5, 2) NOT NULL,
+    "Pick Rate" numeric(5, 2) NOT NULL,
+    CONSTRAINT "Hero Meta Data_pkey" PRIMARY KEY ("Hero ID")
 );
 
 CREATE TABLE IF NOT EXISTS public."Hero Spirit Scaling"
 (
-    "Hero Name" text NOT NULL,
+    "Hero Name" text COLLATE pg_catalog."default" NOT NULL,
     "Hero ID" bigserial NOT NULL,
-    "Base Spirit" numeric(3, 2) NOT NULL,
-    "Spirit Gained On Boon" numeric(2, 2) NOT NULL,
-    PRIMARY KEY ("Hero ID")
+    "Base Spirit" numeric(5, 2) NOT NULL,
+    "Spirit Gained On Boon" numeric(5, 2) NOT NULL,
+    CONSTRAINT "Hero Spirit Scaling_pkey" PRIMARY KEY ("Hero ID")
 );
 
-ALTER TABLE IF EXISTS public."Deadlock Heroes"
-    ADD FOREIGN KEY ("Ability 1")
-    REFERENCES public."Ability 1 Spread" ("Ability Name") MATCH SIMPLE
-    ON UPDATE NO ACTION
-    ON DELETE NO ACTION
-    NOT VALID;
+CREATE TABLE IF NOT EXISTS public."Hero Weapon Stats"
+(
+    "Hero Name" text COLLATE pg_catalog."default" NOT NULL,
+    "Weapon Name" text COLLATE pg_catalog."default" NOT NULL,
+    "Base Damage" numeric(5, 2),
+    "Base Fire Rate" numeric(5, 2),
+    "Base DPS" numeric(5, 2),
+    "Shots Fired" integer,
+    CONSTRAINT "Hero Weapon Stats_pkey" PRIMARY KEY ("Weapon Name")
+);
 
-
-ALTER TABLE IF EXISTS public."Deadlock Heroes"
-    ADD FOREIGN KEY ("Ability 2")
-    REFERENCES public."Ability 2 Spread" ("Ability Name") MATCH SIMPLE
-    ON UPDATE NO ACTION
-    ON DELETE NO ACTION
-    NOT VALID;
-
-
-ALTER TABLE IF EXISTS public."Deadlock Heroes"
-    ADD FOREIGN KEY ("Ability 3")
-    REFERENCES public."Ability 3 Spread" ("Ability Name") MATCH SIMPLE
-    ON UPDATE NO ACTION
-    ON DELETE NO ACTION
-    NOT VALID;
-
-
-ALTER TABLE IF EXISTS public."Deadlock Heroes"
-    ADD FOREIGN KEY ("Ability 4")
-    REFERENCES public."Ability 4 Spread" ("Ability Name") MATCH SIMPLE
+ALTER TABLE IF EXISTS public."Ability 1 Spread"
+    ADD CONSTRAINT "Ability 1 Spread_Hero Name_fkey" FOREIGN KEY ("Hero Name")
+    REFERENCES public."Deadlock Heroes" ("Hero Name") MATCH SIMPLE
     ON UPDATE NO ACTION
     ON DELETE NO ACTION
     NOT VALID;
 
 
 ALTER TABLE IF EXISTS public."Ability 1 Spread"
-    ADD FOREIGN KEY ("Hero Name")
+    ADD CONSTRAINT "Ability 1 Spread_Hero Name_fkey1" FOREIGN KEY ("Hero Name")
     REFERENCES public."Deadlock Heroes" ("Hero Name") MATCH SIMPLE
     ON UPDATE NO ACTION
     ON DELETE NO ACTION
@@ -138,7 +114,7 @@ ALTER TABLE IF EXISTS public."Ability 1 Spread"
 
 
 ALTER TABLE IF EXISTS public."Ability 2 Spread"
-    ADD FOREIGN KEY ("Hero Name")
+    ADD CONSTRAINT "Ability 2 Spread_Hero Name_fkey" FOREIGN KEY ("Hero Name")
     REFERENCES public."Deadlock Heroes" ("Hero Name") MATCH SIMPLE
     ON UPDATE NO ACTION
     ON DELETE NO ACTION
@@ -146,7 +122,7 @@ ALTER TABLE IF EXISTS public."Ability 2 Spread"
 
 
 ALTER TABLE IF EXISTS public."Ability 3 Spread"
-    ADD FOREIGN KEY ("Hero Name")
+    ADD CONSTRAINT "Ability 3 Spread_Hero Name_fkey" FOREIGN KEY ("Hero Name")
     REFERENCES public."Deadlock Heroes" ("Hero Name") MATCH SIMPLE
     ON UPDATE NO ACTION
     ON DELETE NO ACTION
@@ -154,7 +130,7 @@ ALTER TABLE IF EXISTS public."Ability 3 Spread"
 
 
 ALTER TABLE IF EXISTS public."Ability 4 Spread"
-    ADD FOREIGN KEY ("Hero Name")
+    ADD CONSTRAINT "Ability 4 Spread_Hero Name_fkey" FOREIGN KEY ("Hero Name")
     REFERENCES public."Deadlock Heroes" ("Hero Name") MATCH SIMPLE
     ON UPDATE NO ACTION
     ON DELETE NO ACTION
@@ -162,7 +138,7 @@ ALTER TABLE IF EXISTS public."Ability 4 Spread"
 
 
 ALTER TABLE IF EXISTS public."Hero Health Data"
-    ADD FOREIGN KEY ("Hero Name")
+    ADD CONSTRAINT "Hero Health Data_Hero Name_fkey" FOREIGN KEY ("Hero Name")
     REFERENCES public."Deadlock Heroes" ("Hero Name") MATCH SIMPLE
     ON UPDATE NO ACTION
     ON DELETE NO ACTION
@@ -170,15 +146,7 @@ ALTER TABLE IF EXISTS public."Hero Health Data"
 
 
 ALTER TABLE IF EXISTS public."Hero Meta Data"
-    ADD FOREIGN KEY ("Hero Name")
-    REFERENCES public."Deadlock Heroes" ("Hero Name") MATCH SIMPLE
-    ON UPDATE NO ACTION
-    ON DELETE NO ACTION
-    NOT VALID;
-
-
-ALTER TABLE IF EXISTS public."Hero Weapon Stats"
-    ADD FOREIGN KEY ("Hero Name")
+    ADD CONSTRAINT "Hero Meta Data_Hero Name_fkey" FOREIGN KEY ("Hero Name")
     REFERENCES public."Deadlock Heroes" ("Hero Name") MATCH SIMPLE
     ON UPDATE NO ACTION
     ON DELETE NO ACTION
@@ -186,7 +154,15 @@ ALTER TABLE IF EXISTS public."Hero Weapon Stats"
 
 
 ALTER TABLE IF EXISTS public."Hero Spirit Scaling"
-    ADD FOREIGN KEY ("Hero Name")
+    ADD CONSTRAINT "Hero Spirit Scaling_Hero Name_fkey" FOREIGN KEY ("Hero Name")
+    REFERENCES public."Deadlock Heroes" ("Hero Name") MATCH SIMPLE
+    ON UPDATE NO ACTION
+    ON DELETE NO ACTION
+    NOT VALID;
+
+
+ALTER TABLE IF EXISTS public."Hero Weapon Stats"
+    ADD CONSTRAINT "Hero Weapon Stats_Hero Name_fkey" FOREIGN KEY ("Hero Name")
     REFERENCES public."Deadlock Heroes" ("Hero Name") MATCH SIMPLE
     ON UPDATE NO ACTION
     ON DELETE NO ACTION
